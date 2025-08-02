@@ -66,10 +66,9 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ wifi_perc,     "  %2s%% |",  "wlp3s0" },
+	{ wifi_perc,     "  %2s%% |",  "wl01" },
     { temp,         "  %s °C |" ,   "/sys/class/thermal/thermal_zone0/temp"},
     { ram_perc,     "  %2s%% |",         NULL},
     { cpu_perc,     "  %2s%% |",         NULL},
-	{ battery_perc, "  %2s%% |",         "BAT0"},
 	{ datetime,     "%s",             "%F %H:%M" },
 };
